@@ -8,6 +8,9 @@ To **pogrubienie**, to *kursywa*, a to ~~przekreślenie~~. Kod w linii: `const x
 
 ## Nagłówki i spis treści
 
+---
+
+
 ### Poziom 3
 
 #### Poziom 4
